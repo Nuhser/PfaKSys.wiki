@@ -216,5 +216,4 @@ That way PfaKSys doesn't need to be turned on every time your server restarts.
 
 ----
 
-That should be all. 🥳<br>
-If you get stuck or have any questions contact us or check out the [forum](https://github.com/Nuhser/PfaKSys/discussions).
+That should be all. 🥳
