@@ -4,4 +4,4 @@ Set the **server address**, **port number**, **SSL** and **TLS** settings to the
 
 The **login name** and **password** aren't set inside these settings. You have to add them in to the `custom_config.json`. For more information on that view the [installation section](https://github.com/Nuhser/PfaKSys/wiki/Installation#3-configure-pfaksys) of the wiki.
 
-![image](https://user-images.githubusercontent.com/23124916/155874224-ea661ef1-8fec-4990-af94-c47dcdd02fcf.png)
+![image](https://user-images.githubusercontent.com/23124916/155890019-4d1c0aea-61bb-4a3f-80cf-1e9df80ab82a.png)
