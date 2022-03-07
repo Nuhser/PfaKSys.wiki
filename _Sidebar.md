@@ -6,6 +6,7 @@
 # Installation
 
 - [Installation](https://github.com/Nuhser/PfaKSys/wiki/Installation)
+- [Updating](https://github.com/Nuhser/PfaKSys/wiki/Updating)
 
 # System Settings
 
